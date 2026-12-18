@@ -1,16 +1,49 @@
-## Hi there 👋
 
-<!--
-**zenvory02/zenvory02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# ZENVORY
+### Behind the Code. Beyond the Visible.
 
-Here are some ideas to get you started:
+> An independent digital identity focused on learning, building, exploring and evolving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## WHO IS ZENVORY?
+
+A cybersecurity learner and developer in training.
+
+Exploring how digital systems work, understanding security principles and developing practical technology projects.
+
+No claims without knowledge. No shortcuts to mastery.
+
+## CURRENT LEARNING PATH
+
+- [ ] Computer fundamentals
+- [ ] Networking fundamentals
+- [ ] Linux fundamentals
+- [ ] Python programming
+- [ ] Cybersecurity fundamentals
+- [ ] Ethical hacking in authorized labs
+- [ ] Web development
+- [ ] Security testing and analysis
+
+## AREAS OF INTEREST
+
+- Cybersecurity
+- Ethical hacking
+- Software development
+- Network security
+- Digital systems
+- Technology research
+
+## PROJECTS
+
+*Projects will be documented here as they develop.*
+
+## PHILOSOPHY
+
+**Learn. Build. Explore. Evolve.**
+
+Behind the Code. Beyond the Visible.
+
+---
+
+<sub>ZENVORY | Independent Digital Identity | 2026</sub>
